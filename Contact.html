@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Bnet El Blad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Bnet El Blad</div>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="index.html#about">À propos</a>
+        <a href="index.html#menu">Notre Menu</a>
+        <a href="index.html#galerie">Galerie</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="contact">
+
+    <h1>Contact & Réservation</h1>
+
+    <p>Réservez votre table chez Bnet El Blad.</p>
+
+    <form id="reservationForm">
+
+        <label>Nom complet</label>
+        <input type="text" id="nom" placeholder="Votre nom" required>
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Votre email" required>
+
+        <label>Numéro de téléphone</label>
+        <input type="tel" id="telephone" placeholder="Votre téléphone" required>
+
+        <label>Date de réservation</label>
+        <input type="date" id="date" required>
+
+        <label>Nombre de personnes</label>
+        <input type="number" id="personnes" min="1" max="20"
+        placeholder="Nombre de personnes" required>
+
+        <label>Message</label>
+        <textarea id="message" placeholder="Votre message"></textarea>
+
+        <button type="submit">Envoyer la réservation</button>
+
+        <p id="confirmation"></p>
+
+    </form>
+
+</section>
+
+<footer class="footer">
+    <h2>Bnet El Blad</h2>
+    <p>La cuisine traditionnelle algérienne, avec amour et authenticité.</p>
+    <p>© 2026 Bnet El Blad - Tous droits réservés.</p>
+</footer>
+
+<script src="script.js"></script>
+<button id="themeToggle">🌙</button>
+</body>
+</html>
+ 
